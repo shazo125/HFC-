@@ -1,0 +1,141 @@
+.foods-page { padding-bottom: 8px; }
+
+/* Header */
+.foods-header {
+  background: #111;
+  padding: 22px 20px 26px;
+  text-align: center;
+}
+.foods-title { color: #fff; font-size: 22px; font-weight: 900; letter-spacing: -0.3px; }
+.foods-sub { color: #F5A623; font-size: 11px; font-weight: 500; margin-top: 4px; letter-spacing: 0.3px; }
+
+/* Search */
+.foods-search-wrap { padding: 14px 16px 0; }
+.foods-search {
+  background: #fff;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 11px 14px 11px 18px;
+  gap: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+.foods-search i { color: #bbb; font-size: 13px; flex-shrink: 0; }
+.foods-search input {
+  flex: 1; border: none; outline: none;
+  font-size: 13px; color: #333; background: transparent;
+}
+.foods-search input::placeholder { color: #bbb; }
+.clear-btn { background: none; border: none; color: #bbb; font-size: 13px; display: flex; align-items: center; }
+
+/* Tabs */
+.foods-tabs {
+  display: flex; gap: 8px;
+  padding: 14px 16px 0;
+  overflow-x: auto;
+}
+.foods-tabs::-webkit-scrollbar { display: none; }
+
+.tab-btn {
+  background: #fff;
+  border: 2px solid #eee;
+  color: #999;
+  font-size: 11px; font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 50px;
+  white-space: nowrap; flex-shrink: 0;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.tab-btn.active {
+  background: linear-gradient(135deg, #F5A623, #E8940F);
+  border-color: transparent; color: #fff;
+  box-shadow: 0 4px 14px rgba(245,166,35,0.35);
+}
+.tab-btn:hover:not(.active) { border-color: #F5A623; color: #F5A623; }
+
+/* Count */
+.foods-count { padding: 10px 16px 4px; }
+.foods-count span { font-size: 11px; color: #aaa; font-weight: 500; }
+
+/* Empty */
+.foods-empty {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  padding: 60px 20px; gap: 10px; color: #ccc;
+}
+.foods-empty i { font-size: 40px; opacity: 0.3; }
+.foods-empty p { font-size: 15px; font-weight: 700; color: #999; }
+.foods-empty span { font-size: 12px; color: #bbb; }
+
+/* Grid */
+.foods-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding: 10px 16px 0;
+}
+
+.menu-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.09);
+  transition: transform 0.22s cubic-bezier(0.4,0,0.2,1), box-shadow 0.22s;
+  cursor: pointer;
+}
+.menu-card:hover { transform: translateY(-4px); box-shadow: 0 10px 28px rgba(0,0,0,0.14); }
+
+.menu-img-wrap {
+  width: 100%; height: 110px;
+  position: relative; overflow: hidden;
+}
+.menu-img-wrap img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.menu-card:hover .menu-img-wrap img { transform: scale(1.08); }
+.menu-img-wrap::after {
+  content: '';
+  position: absolute; bottom: 0; left: 0; right: 0; height: 35px;
+  background: linear-gradient(to top, rgba(0,0,0,0.22), transparent);
+  pointer-events: none;
+}
+
+.menu-tag {
+  position: absolute; top: 8px; left: 8px;
+  background: rgba(0,0,0,0.55); color: #fff;
+  font-size: 8px; font-weight: 800;
+  padding: 3px 8px; border-radius: 20px;
+  letter-spacing: 0.4px; backdrop-filter: blur(6px); z-index: 2;
+}
+
+.menu-info { padding: 10px 10px 12px; }
+.menu-name {
+  font-size: 12px; font-weight: 700; color: #1a1a2e;
+  margin-bottom: 3px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.menu-desc {
+  font-size: 10px; color: #aaa; line-height: 1.4; margin-bottom: 6px;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.menu-rating { display: flex; align-items: center; gap: 3px; margin-bottom: 8px; }
+.menu-rating i { color: #F5A623; font-size: 10px; }
+.menu-rating span { font-size: 11px; font-weight: 700; color: #333; }
+.review-count { font-size: 10px !important; font-weight: 400 !important; color: #aaa !important; }
+
+.menu-bottom { display: flex; align-items: center; justify-content: space-between; }
+.menu-price { font-size: 13px; font-weight: 900; color: #F5A623; }
+
+.add-btn {
+  background: linear-gradient(135deg, #F5A623, #E8940F);
+  border: none; color: #fff;
+  width: 28px; height: 28px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px;
+  box-shadow: 0 3px 10px rgba(245,166,35,0.4);
+  transition: all 0.2s; flex-shrink: 0;
+}
+.add-btn:hover { transform: scale(1.12); }
+.add-btn:active { transform: scale(0.88); }

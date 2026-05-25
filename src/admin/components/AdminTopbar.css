@@ -1,0 +1,149 @@
+.admin-topbar {
+  background: #fff;
+  border-bottom: 1px solid #E5E7EB;
+  padding: 0 24px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  position: sticky;
+  top: 0;
+  z-index: 90;
+}
+
+.atb-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.atb-menu {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: #64748B;
+  font-size: 16px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.atb-menu:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+  border-color: #CBD5E1;
+}
+
+.atb-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.atb-bc-root {
+  color: #94A3B8;
+}
+
+.atb-breadcrumb i {
+  font-size: 10px;
+  color: #CBD5E1;
+}
+
+.atb-bc-current {
+  color: #1E293B;
+  font-weight: 700;
+}
+
+.atb-right {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.atb-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.atb-search i {
+  position: absolute;
+  left: 14px;
+  color: #94A3B8;
+  font-size: 14px;
+}
+
+.atb-search input {
+  background: #F1F5F9;
+  border: 1px solid transparent;
+  padding: 10px 14px 10px 40px;
+  border-radius: 12px;
+  font-size: 13px;
+  width: 240px;
+  transition: all 0.2s;
+}
+
+.atb-search input:focus {
+  outline: none;
+  background: #fff;
+  border-color: var(--admin-primary);
+  width: 300px;
+  box-shadow: 0 4px 12px -2px rgba(245, 166, 35, 0.1);
+}
+
+.atb-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 24px;
+  border-left: 1px solid #E2E8F0;
+}
+
+.atb-icon-btn {
+  background: transparent;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  color: #64748B;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s;
+}
+
+.atb-icon-btn:hover {
+  background: #F8FAFC;
+  color: #1E293B;
+}
+
+.atb-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 8px;
+  height: 8px;
+  background: #EF4444;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .atb-search {
+    display: none;
+  }
+
+  .atb-breadcrumb {
+    display: none;
+  }
+}

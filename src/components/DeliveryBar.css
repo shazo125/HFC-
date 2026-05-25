@@ -1,0 +1,44 @@
+.delivery-bar {
+  background: #111111;
+  padding: 2px 16px 14px;
+  flex-shrink: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.delivery-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.location-icon {
+  color: #F5A623;
+  font-size: 15px;
+  filter: drop-shadow(0 0 6px rgba(245, 166, 35, 0.6));
+}
+
+.deliver-to {
+  display: block;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.location-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  letter-spacing: 0.2px;
+}
+
+.location-btn i {
+  font-size: 10px;
+  color: #F5A623;
+}

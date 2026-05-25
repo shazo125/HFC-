@@ -1,0 +1,239 @@
+.admin-sidebar {
+  background: var(--admin-sidebar);
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  flex-shrink: 0;
+  z-index: 100;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.admin-sidebar.open {
+  width: 260px;
+}
+
+.admin-sidebar.closed {
+  width: 72px;
+}
+
+/* Logo Section */
+.asb-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 18px;
+  min-height: 80px;
+  cursor: pointer;
+}
+
+.asb-logo-icon {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, var(--admin-primary), var(--admin-primary-dark));
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  position: relative;
+  box-shadow: 0 8px 16px -4px rgba(245, 166, 35, 0.5);
+}
+
+.asb-logo-icon i {
+  color: #fff;
+  font-size: 18px;
+  z-index: 2;
+}
+
+.asb-logo-glow {
+  position: absolute;
+  inset: 0;
+  background: var(--admin-primary);
+  filter: blur(8px);
+  opacity: 0.5;
+  border-radius: 12px;
+}
+
+.asb-brand {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  display: block;
+}
+
+.asb-brand-dot {
+  color: var(--admin-primary);
+}
+
+.asb-brand-sub {
+  color: #64748B;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Navigation */
+.asb-nav {
+  flex: 1;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.asb-nav-section {
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 1px;
+  padding: 12px 12px 8px;
+}
+
+.asb-link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: #94A3B8;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  position: relative;
+  text-decoration: none;
+}
+
+.asb-link-icon {
+  width: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.asb-link i {
+  font-size: 18px;
+}
+
+.asb-link:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}
+
+.asb-link.active {
+  background: var(--admin-primary);
+  color: #fff;
+  box-shadow: 0 4px 12px -2px rgba(245, 166, 35, 0.3);
+}
+
+.asb-active-indicator {
+  position: absolute;
+  right: 12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+/* Footer Section */
+.asb-footer {
+  padding: 20px 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.asb-user-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+}
+
+.asb-user-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #1E293B;
+  color: var(--admin-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  position: relative;
+}
+
+.asb-user-status {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 12px;
+  height: 12px;
+  background: #10B981;
+  border: 2px solid #0F172A;
+  border-radius: 50%;
+}
+
+.asb-user-name {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.asb-user-role {
+  color: #64748B;
+  font-size: 12px;
+}
+
+.asb-footer-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.asb-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.asb-action-btn:hover {
+  background: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+}
+
+.asb-back-app {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: var(--admin-primary);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+.asb-back-app:hover {
+  background: rgba(59, 130, 246, 0.1);
+  border-color: rgba(59, 130, 246, 0.2);
+}

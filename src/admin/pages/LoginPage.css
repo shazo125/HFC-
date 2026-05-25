@@ -1,0 +1,164 @@
+.aln-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #111827 0%, #1F2937 50%, #111827 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.aln-card {
+  background: #fff;
+  border-radius: 24px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+.aln-logo {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.aln-logo-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, #F5A623, #E8940F);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 18px rgba(245, 166, 35, 0.4);
+}
+
+.aln-logo-icon i {
+  color: #fff;
+  font-size: 22px;
+}
+
+.aln-brand {
+  font-size: 28px;
+  font-weight: 900;
+  color: #111827;
+  letter-spacing: 3px;
+  line-height: 1;
+  display: block;
+}
+
+.aln-brand-sub {
+  font-size: 11px;
+  color: #F5A623;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.aln-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.aln-sub {
+  font-size: 13px;
+  color: #6B7280;
+  margin-bottom: 24px;
+}
+
+.aln-error {
+  background: #FEF2F2;
+  color: #DC2626;
+  border: 1px solid #FECACA;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.aln-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.aln-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.aln-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.aln-input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #F9FAFB;
+  border: 1.5px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: all 0.2s;
+}
+
+.aln-input:focus-within {
+  border-color: #F5A623;
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.12);
+  background: #fff;
+}
+
+.aln-input i {
+  color: #9CA3AF;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.aln-input input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #111827;
+  background: transparent;
+}
+
+.aln-btn {
+  background: linear-gradient(135deg, #F5A623, #E8940F);
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 6px 18px rgba(245, 166, 35, 0.4);
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+
+.aln-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.aln-btn:disabled {
+  opacity: 0.7;
+}
+
+.aln-hint {
+  text-align: center;
+  font-size: 11px;
+  color: #9CA3AF;
+  margin-top: 16px;
+}
